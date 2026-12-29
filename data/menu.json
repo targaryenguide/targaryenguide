@@ -351,7 +351,8 @@
         },
         {
             "stage_id": "arena/dep_thanh_tu",
-            "stage_name": "Đẹp Thanh Tú"
+            "stage_name": "Đẹp Thanh Tú",
+            "done": true
         }
     ],
     "association": [
